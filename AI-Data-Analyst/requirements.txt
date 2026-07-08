@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+openpyxl
+reportlab
+langchain
+sqlite-utils
+python-dotenv
+PyPDF2
+scikit-learn
+transformers
+tiktoken
